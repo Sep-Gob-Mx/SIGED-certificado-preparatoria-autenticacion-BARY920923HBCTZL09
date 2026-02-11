@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-BARY920923HBCTZL09
+BARY920923HBCTZL09
